@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="logo-light.gif">
-  <img src="logo-dark.gif" alt="Anomalytics: the bars of a day's anomalies collapse into the Anomalytics logo" width="960">
+  <source media="(prefers-color-scheme: light)" srcset="intro-light.gif">
+  <img src="intro-dark.gif" alt="Anomalytics: the bars of a day's anomalies collapse into the Anomalytics logo" width="960">
 </picture>
 
 **Find unusual activity in camera footage. Review the moments that matter.**
