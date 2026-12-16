@@ -8,3 +8,7 @@
 Anomalytics learns what is normal for each camera and flags anomalies with video clips.
 
 [Latest release](https://github.com/tddc88-2026-company2/company2-delivery/releases/latest) · [Install guide](https://github.com/tddc88-2026-company2/company2-delivery/blob/main/RUNBOOK.md)
+
+<details><summary>▶ Watch the 47-second intro (sound on)</summary>
+https://github.com/user-attachments/assets/b4be6c6a-552f-4ee8-bbcc-ef9115dc9b1e
+</details>
